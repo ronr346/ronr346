@@ -6,47 +6,41 @@ I build autonomous AI agents that make decisions, trade markets, and solve real 
 
 ---
 
-### 🔥 What I'm Working On
+### 🔥 What I'm Building
 
-🤖 **[Agentic Trading Bot](https://github.com/ronr346/agentic-trading-bot)** — AI-powered stock scanner using Qullamaggie momentum strategies. TradingView scanning → Claude AI analyst → Interactive Brokers execution. Generates annotated charts, scores setups, and trades autonomously.
+🤖 **Agentic Trading Bot** — AI-powered stock analysis system that scans markets, generates annotated charts, and scores trading setups using momentum strategies. Features an autonomous Claude AI analyst with a 60-point scoring rubric and real-time chart generation. `Commercial Product`
 
-🪙 **Crypto Trading Agent** — Autonomous crypto trading agent on Binance with R-based risk management, circuit breakers, and position sizing.
+🪙 **Crypto Trading Agent** — Autonomous cryptocurrency trading agent with R-based risk management, circuit breakers, and intelligent position sizing. `Commercial Product`
 
-✈️ **[Flight Agent](https://github.com/ronr346/flight-agent)** — Smart flight price scanner with Google Flights calendar scraping and AI-driven date selection.
+✈️ **[Flight Agent](https://github.com/ronr346/flight-agent)** — Smart flight price optimization tool. Scrapes airline calendars and uses AI to find the best travel dates and prices.
 
-🏠 **[US Real Estate Analyzer](https://github.com/ronr346/us-realestate-analyzer)** — Distressed property scanner + ARV calculator + wholesale deal metrics.
+🏠 **[US Real Estate Analyzer](https://github.com/ronr346/us-realestate-analyzer)** — Distressed property scanner for the US wholesale market. Calculates ARV, repair costs, and deal profitability metrics.
 
-📸 **[Instagram Automation](https://github.com/ronr346/instagram-automation)** — AI-driven content generation and engagement automation.
+📸 **Instagram Automation** — AI-driven social media content generation and engagement automation system. `Commercial Product`
+
+🔧 **[OpenClaw Installer](https://github.com/ronr346/openclaw-installer)** — Enterprise deployment tool for AI agent infrastructure. Built for B2B distribution.
 
 ---
 
 ### 🛠️ Tech Stack
 
 ```
-AI/ML:        Claude API, Prompt Engineering, AI Agents, RAG
+AI/ML:        Claude API, Prompt Engineering, AI Agents, RAG, LLM Integration
 Languages:    Python, JavaScript
 Trading:      TradingView, yfinance, Interactive Brokers API, Binance API
-Infra:        OpenClaw, Node.js, Git, PowerShell
-Data:         pandas, mplfinance, yfinance
+Data:         pandas, mplfinance, NumPy
+Infra:        OpenClaw, Node.js, Git, REST APIs
 ```
 
 ---
 
-### 📊 Stats
+### 📊 About Me
 
 - 🎓 Computer Science, Year 1 — Ben Gurion University
-- 📈 Built and sold trading bot licenses (₪15K+ revenue as a student)
-- 🤖 Run autonomous AI agents 24/7 for personal and business use
+- 🤖 Multiple AI products in production with paying customers
+- 📈 Autonomous agents running 24/7 across different markets
 - 🇮🇱 Based in Israel
-
----
-
-### 🎯 Goals for 2026
-
-- [ ] Land an AI Engineering student position
-- [ ] Scale AI consulting business to ₪20K/month
-- [ ] Grow crypto portfolio with autonomous trading agent
-- [ ] Contribute to open-source AI projects
+- 🎯 Specializing in AI Engineering & autonomous agent systems
 
 ---
 
