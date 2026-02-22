@@ -20,6 +20,8 @@ I build autonomous AI agents that make decisions, trade markets, and solve real 
 
 🔧 **[OpenClaw Installer](https://github.com/ronr346/openclaw-installer)** — Enterprise deployment tool for AI agent infrastructure. Built for B2B distribution.
 
+🎒 **[OpenClaw Skills Pack](https://github.com/ronr346/openclaw-skills-pack)** — Curated collection of 11 useful skills for OpenClaw AI agents. Includes research agents, GitHub integration, coding assistants, and trading knowledge.
+
 ---
 
 ### 🛠️ Tech Stack
